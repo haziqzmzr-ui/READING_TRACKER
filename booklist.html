@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width,initial-scale=1"/>
+    <title>Reading Tracker - Reading List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="app-nav">
+        <div class="brand">
+            <div class="logo">Book</div> 
+            <h1>Reading Tracker</h1>
+        </div>
+        <div class="nav-actions">
+            <button class="btn btn-ghost" onclick="window.location='index.html'">Search</button>
+            <button class="btn btn-ghost" onclick="window.location='booklist.html'">Reading List</button>
+            <button class="btn btn-ghost" onclick="window.location='about.html'">About</button>
+        </div>
+    </nav>
+
+    <div class="app fade-in">
+        <div class="list-controls">
+            <h2>Your Reading List</h2>
+            <div class="actions">
+                <button id="refreshBtn" class="btn small-btn">Refresh</button>
+                <button id="clearAll" class="btn small-btn danger">Clear All</button>
+            </div>
+        </div>
+        
+        <div id="readingList" class="list-container">
+            </div>
+    </div>
+
+    <footer class="app-footer">Reading Tracker v2.0 | Developed by Ilhan Haziq</footer>
+
+    <div id="toast-container" class="toast-container"></div>
+
+    <script src="booklist.js"></script>
+</body>
+</html>

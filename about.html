@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>About | Reading Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="app-nav">
+    <div class="brand">
+      <div class="logo">📚</div>
+      <h1>Reading Tracker</h1>
+    </div>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" onclick="window.location='index.html'">Search</button>
+      <button class="btn btn-ghost" onclick="window.location='booklist.html'">Reading List</button>
+      <button class="btn btn-ghost" onclick="window.location='about.html'">About</button>
+    </div>
+  </nav>
+
+  <div class="app fade-in">
+    <div class="card">
+      <h2>About This App</h2>
+      <p><strong>Reading Tracker</strong> lets users search authors (OpenLibrary) and add books to a personal reading list. The app demonstrates API integration and full CRUD operations. Data is saved locally in a JSON file.</p>
+      <p>Developed with Electron.js, Node.js, and JavaScript.</p>
+      <p>Developer: <strong>Ilhan Haziq</strong></p>
+    </div>
+  </div>
+
+  <footer class="app-footer">Reading Tracker v2.0 | Developed by Ilhan Haziq</footer>
+
+  <script src="about.js"></script>
+</body>
+</html>

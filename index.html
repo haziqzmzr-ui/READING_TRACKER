@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Reading Tracker - Search</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="app-nav">
+  <div class="brand">
+    <div class="logo">Book</div> 
+    <h1>Reading Tracker</h1>
+  </div>
+  <div class="nav-actions">
+    <button class="btn btn-ghost" onclick="window.location='index.html'">Search</button>
+    <button class="btn btn-ghost" onclick="window.location='booklist.html'">Reading List</button>
+    <button class="btn btn-ghost" onclick="window.location='about.html'">About</button>
+  </div>
+</nav>
+
+<div class="app fade-in">
+  <div class="card search-panel">
+    <h2>Search Author</h2>
+    <div class="search-row">
+      <input id="authorInput" class="input" placeholder="Type author name (example: roald)" autofocus/>
+      <button id="searchBtn" class="btn btn-primary">Search</button>
+    </div>
+
+    <div id="results" class="results-list"></div>
+  </div>
+</div>
+
+<footer class="app-footer">Reading Tracker v2.0 | Developed by Ilhan Haziq</footer>
+
+<div id="toast-container" class="toast-container"></div>
+
+<script src="renderer.js"></script>
+</body>
+</html>
